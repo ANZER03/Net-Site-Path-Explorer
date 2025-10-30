@@ -1,4 +1,4 @@
-## PFE — Network Site Path Finder
+## PFE — Network Site Path Explorer
 
 Professional-grade desktop tool to automate a manual network analysis task: discover and store all possible connectivity paths between network sites based on link data. The application supports Oracle and MySQL backends, provides a user-friendly Swing UI for data import/export, and persists computed results for auditing and reporting.
 
