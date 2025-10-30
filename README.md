@@ -1,4 +1,4 @@
-## PFE — Network Site Path Finder (Oracle/MySQL, Java Swing)
+## PFE — Network Site Path Finder
 
 Professional-grade desktop tool to automate a manual network analysis task: discover and store all possible connectivity paths between network sites based on link data. The application supports Oracle and MySQL backends, provides a user-friendly Swing UI for data import/export, and persists computed results for auditing and reporting.
 
@@ -165,14 +165,7 @@ PFE/
 - “No paths shown” → Ensure `LIEN` and `SITE` data are loaded and the site name matches `SITE.SITE_NAME`.
 - Export produces empty CSV → Ensure `RESULTAT` is populated (run per-site or batch path computation).
 
----
-
-### License
-Add your company’s or project’s license here.
-
----
-
 ### Acknowledgments
-This project was initiated with engineering input from Orange for operational network path analysis.
+This project is covered by an Orange Engineer, building on the initial engineering input from Orange for operational network path analysis.
 
 
